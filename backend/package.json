@@ -1,0 +1,37 @@
+{
+  "name": "contesthub-backend",
+  "version": "1.0.0",
+  "description": "Backend API for ContestHub CP Tracker",
+  "main": "src/server.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "workers": "tsx src/workers/worker-runner.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "start-workers": "node dist/workers/worker-runner.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "bullmq": "^5.78.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.13",
+    "sqlite3": "^5.1.7",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.12.12",
+    "@types/nodemailer": "^6.4.15",
+    "@types/web-push": "^3.3.2",
+    "tsx": "^4.10.1",
+    "typescript": "^5.4.5"
+  }
+}
